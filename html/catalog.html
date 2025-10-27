@@ -24,11 +24,43 @@
     </header>
 
     <main class="main">
-        <section class="catalog">
-            <div class="container">
+        <div class="container catalog-container">
+            <!-- Боковая панель с рекламой -->
+            <aside class="sidebar">
+                <div class="ad-section">
+                    <div class="spec-h"><h3>Специальные предложения <i class='bx bxs-megaphone'></i></h3></div>
+                    
+                    <!-- Рекламная плашка 1 -->
+                    <div class="ad-card">
+                        <div class="ad-badge">Акция</div>
+                        <h4>Скидка 15% на первый заказ!</h4>
+                        <p>Используйте промокод: WELCOME15</p>
+                        <button class="btn btn-ad">Получить скидку</button>
+                    </div>
+                    
+                    <!-- Рекламная плашка 2 -->
+                    <div class="ad-card">
+                        <div class="ad-badge">Новинка</div>
+                        <h4>Эксклюзивные материалы</h4>
+                        <p>Теперь доступна печать супер-пупер пластиком</p>
+                        <button class="btn btn-ad">Подробнее</button>
+                    </div>
+                    
+                    <!-- Рекламная плашка 3 -->
+                    <div class="ad-card">
+                        <div class="ad-badge">Скидка</div>
+                        <h4>Распродажа моделей</h4>
+                        <p>Успейте приобрести модели со скидкой до 30%</p>
+                        <button class="btn btn-ad">Смотреть</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Основной контент каталога -->
+            <section class="catalog-content">
                 <h1>Каталог товаров <i class='bx bx-list-ul'></i></h1>
                 <div class="product-grid">
-                    <!-- Плашка товара 1 -->
+                    <!-- Плашки товаров -->
                     <article class="product-card">
                         <img src="" alt="Название модели 1" class="product-img">
                         <h3 class="product-title">Название модели 1</h3>
@@ -38,7 +70,7 @@
                             <button class="btn btn-fav"><i class='bx bxs-heart'></i></button>
                         </div>
                     </article>
-                    <!-- Плашка товара 2 -->
+                    
                     <article class="product-card">
                         <img src="" alt="Название модели 2" class="product-img">
                         <h3 class="product-title">Название модели 2</h3>
@@ -48,28 +80,11 @@
                             <button class="btn btn-fav"><i class='bx bxs-heart'></i></button>
                         </div>
                     </article>
-                    <article class="product-card">
-                        <img src="" alt="Название модели 2" class="product-img">
-                        <h3 class="product-title">Название модели 2</h3>
-                        <p class="product-price">1200 ₽</p>
-                        <div class="product-card-actions">
-                            <button class="btn btn-buy">Купить</button>
-                            <button class="btn btn-fav"><i class='bx bxs-heart'></i></button>
-                        </div>
-                    </article>
-                    <article class="product-card">
-                        <img src="" alt="Название модели 2" class="product-img">
-                        <h3 class="product-title">Название модели 2</h3>
-                        <p class="product-price">1200 ₽</p>
-                        <div class="product-card-actions">
-                            <button class="btn btn-buy">Купить</button>
-                            <button class="btn btn-fav"><i class='bx bxs-heart'></i></button>
-                        </div>
-                    </article>
-                    <!-- Добавьте столько плашек, сколько нужно -->
+                    
+                    <!-- Остальные товары -->
                 </div>
-            </div>
-        </section>
+            </section>
+        </div>
     </main>
 
     <footer class="footer">
